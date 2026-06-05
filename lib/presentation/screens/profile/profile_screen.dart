@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:lucide_icons_flutter/lucide_icons.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import '../../../config/colors.dart';
 import '../../../config/typography.dart';
 import '../../../config/constants.dart';
@@ -94,7 +94,7 @@ class ProfileScreen extends StatelessWidget {
                           ),
                         ),
                         child: Text(
-                          '${(user.membershipTier ?? 'Standard').toUpperCase()} MEMBER • JOINED ${(user.memberSince ?? '').toUpperCase()}',
+                          '${(user.membershipTier ?? 'Gold').toUpperCase()} MEMBER • JOINED ${user.memberSince.toUpperCase()}',
                           style: AppTypography.caption.copyWith(
                             color: AppColors.primary,
                             fontWeight: FontWeight.w700,

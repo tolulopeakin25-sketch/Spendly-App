@@ -25,7 +25,7 @@ dependencies:
 
   # UI
   fl_chart: ^0.66.0
-  lucide_icons_flutter: ^0.0.2
+  lucide_icons: ^0.257.0
   font_awesome_flutter: ^10.7.0
   flutter_svg: ^2.0.9
   shimmer: ^3.0.0

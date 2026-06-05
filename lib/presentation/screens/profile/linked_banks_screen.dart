@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-import 'package:lucide_icons_flutter/lucide_icons.dart';
+import 'package:lucide_icons/lucide_icons.dart';
 import '../../../config/colors.dart';
 import '../../../config/typography.dart';
 import '../../../core/utils/mock_data.dart';
-import '../../../core/utils/currency_formatter.dart';
 import '../../../data/models/bank_account_model.dart';
 
 class LinkedBanksScreen extends StatefulWidget {
